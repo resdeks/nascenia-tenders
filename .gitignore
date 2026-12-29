@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.csv
+*.xlsx
+state.json
+node_modules/
+frontend/node_modules/
+frontend/dist/
+server.log
+server.err.log
+
+*.tsbuildinfo

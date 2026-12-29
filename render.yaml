@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: nascenia-tenders
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: API
+        sync: false # set your TendersAPI key in the Render dashboard
+
+# Deploy: push this repo, then in Render: New > Blueprint > pick repo.
+# (Free plan sleeps when idle; first request after sleep takes ~30-60s.)

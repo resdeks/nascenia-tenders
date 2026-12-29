@@ -1,0 +1,9 @@
+.git
+.env
+__pycache__
+*.log
+*.csv
+*.xlsx
+state.json
+frontend/node_modules
+frontend/dist
